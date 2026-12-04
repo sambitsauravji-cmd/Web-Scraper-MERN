@@ -15,10 +15,7 @@ const Navbar = () => {
       <div className="container navbar-inner">
         <Link to="/" className="brand">
           <span className="brand-badge">WS</span>
-          <div>
-            <span className="brand-title">WebScraper</span>
-            <span className="brand-sub">CSE 3395 MERN</span>
-          </div>
+          <span className="brand-title">WebScraper</span>
         </Link>
 
         <nav className="nav-actions">
