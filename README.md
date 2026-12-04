@@ -1,6 +1,6 @@
 # Web Scraper MERN Application
 
-**Live Demo:** [View Website](YOUR_RENDER_URL)
+**Live Demo:** [View Website](https://web-scraper-mern.onrender.com)
 
 A full-stack **MERN (MongoDB, Express.js, React.js, Node.js)** web scraping application built for **Web Application Projects with React (CSE 3395)**. Authenticated users can submit any HTTP/HTTPS webpage URL to extract structured metadata—page title, meta description, headings (`h1`–`h3`), resolved links, and deduplicated image URLs—persist results to MongoDB Atlas or local MongoDB, search/paginate saved records, inspect full details, and delete records.
 
